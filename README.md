@@ -10,6 +10,7 @@ A clear, hands-on guide to the geometry and structure behind vectors and matrice
 - [Download EPUB](releases/book.epub) - e-reader friendly
 - [View LaTeX](releases/book.tex) - `.tex` source
 - [Read on GitHub Pages](https://little-book-of.github.io/linear-algebra/) - online website
+- [Read in Chinese](https://little-book-of.github.io/linear-algebra/zh-CN/) - 中文站点
 - [Notebook](https://little-book-of.github.io/linear-algebra/books/en-US/lab.html) - Learning with Python
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](
