@@ -12905,3 +12905,10 @@ Nguyen, Duc-Tam (2025). _The Little Book of Linear Algebra_
 ## License
 
 Licensed under **CC BY-NC-SA 4.0**. See [LICENSE](LICENSE) for details.
+
+
+## About This Project
+This is a personal side project built in spare time.
+There is no official support or SLA.
+Maintenance happens when free time is available.
+⭐ Star if you enjoy it.
